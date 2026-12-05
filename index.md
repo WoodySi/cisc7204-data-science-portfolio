@@ -36,6 +36,12 @@ The monthly Pearson correlation rose from **0.71** before the pandemic to **0.91
 
 ### My contribution
 
-I drafted and completed the first team meeting minutes, helped prepare the work plan, and helped source data. I supplied slide text and data, prepared slides 1–6, and helped deliver the presentation. I also worked with Byron to prepare the final Jupyter notebook for submission.
+I served as Team 05’s scribe and progress tracker. I documented meetings, recorded decisions and follow-up actions, and monitored progress against deadlines. I also supported the team’s data validation, notebook development, and dashboard testing.
+
+- **Data validation.** I helped check the cleaned dataset against the original DSEC workbooks, including verifying that same-day and overnight visitor counts added up to the reported visitor totals.
+- **Notebook and visualisations.** Some charts appeared in the saved notebook but disappeared when it was rerun. I helped adjust the workflow so that it both saved and displayed the figures on each run.
+- **Interactive dashboard.** I helped develop the dashboard, tested its filters, and compared its outputs with the notebook results. Switching between the pre-pandemic and recovery periods made it easier to see how the relationship between visitor arrivals and hotel occupancy changed.
+
+This project taught me to check the path from source data to published results and to make that path clear enough for someone else to follow.
 
 [Explore the project repository](https://github.com/WoodySi/cisc7204-semester-project)
